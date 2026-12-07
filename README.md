@@ -53,9 +53,6 @@ Laboratório prático de auditoria de autenticação com Kali Linux, Medusa e Me
 - [ ] Executar o teste autorizado com Medusa.
 - [ ] Registrar a saída e validar o resultado sem expor credenciais desnecessariamente.
 
-**Comando utilizado:** será inserido após a execução.
-
-**Resultado e análise:** pendentes.
 
 **Evidência:** `images/ftp-medusa.png` (a adicionar).
 
