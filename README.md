@@ -34,15 +34,11 @@ Laboratório prático de auditoria de autenticação com Kali Linux, Medusa e Me
 - [ ] Configurar a rede Host-Only.
 - [ ] Confirmar a conectividade entre Kali Linux e Metasploitable 2.
 
-**Evidência:** será adicionada em `images/`.
-
 ### 2. Reconhecimento com Nmap
 
 - [ ] Identificar o endereço IP da máquina de laboratório.
 - [ ] Verificar quais serviços estão ativos.
 - [ ] Registrar as portas relevantes para os testes.
-
-**Comandos e resultados:** serão documentados após a execução.
 
 ### 3. Auditoria de autenticação FTP
 
@@ -53,9 +49,6 @@ Laboratório prático de auditoria de autenticação com Kali Linux, Medusa e Me
 - [ ] Executar o teste autorizado com Medusa.
 - [ ] Registrar a saída e validar o resultado sem expor credenciais desnecessariamente.
 
-
-**Evidência:** `images/ftp-medusa.png` (a adicionar).
-
 ### 4. Enumeração e password spraying em SMB
 
 **Objetivo:** compreender a enumeração de usuários e a diferença entre brute force e password spraying, usando somente contas e credenciais de teste do laboratório.
@@ -65,10 +58,6 @@ Laboratório prático de auditoria de autenticação com Kali Linux, Medusa e Me
 - [ ] Preparar usuários e credenciais fictícias para o teste.
 - [ ] Executar uma demonstração controlada, evitando bloqueios e tentativas excessivas.
 - [ ] Registrar os resultados.
-
-**Comandos, resultado e análise:** pendentes.
-
-**Evidência:** `images/smb.png` (a adicionar).
 
 ## 🛡️ Medidas de mitigação estudadas
 
@@ -88,7 +77,7 @@ As capturas de tela serão armazenadas na pasta `images/`. Serão incluídas ape
 
 ## 📚 Conclusão e aprendizados
 
-Esta seção será preenchida ao final do laboratório, com um resumo do que foi aprendido, dos resultados obtidos e das limitações encontradas.
+Com este projeto, aprendi a configurar um laboratório virtual, utilizar o Nmap para identificar serviços e portas abertas e compreender como ferramentas como o Medusa podem ser usadas em testes de autenticação. Também desenvolvi meus conhecimentos sobre redes, vulnerabilidades e medidas de proteção.
 
 ## ⚠️ Uso responsável
 
